@@ -1,49 +1,68 @@
 <!doctype html>
 <html data-bs-theme="">
-    <head>
-                <title>8.04 - Alex Zhao's Public Pages</title>
 
-            <meta charset="utf-8">
-            <meta http-equiv="X-UA-Compatible" content="IE=edge">
-            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <title>8.04 - Alex Zhao's Public Pages
+    </title>
 
-            
-            
-            
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-            
-                <link  rel="icon" type="image/x-icon" href="../../../../../../assets/favicon.ico">
-            
+    
+    
+    
 
-        <script>var base_url = '../../../../../..';</script>
-            <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Fira+Mono:400,700">
-            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+    <link rel="icon" type="image/x-icon" href="../../../../../../assets/favicon.ico">
+    
+    
 
-            <link rel="stylesheet" href="../../../../../../assets/css/bootstrap.min.css">
-            <link rel="stylesheet" href="../../../../../../assets/css/root.min.css">
-            <link rel="stylesheet" href="../../../../../../assets/css/main.min.css">
-            <link rel="stylesheet" href="../../../../../../assets/css/media.min.css">
-            <link rel="stylesheet" href="../../../../../../assets/css/mkdocstrings.min.css">
-                <link href="../../../../../../extra.css" rel="stylesheet">
-                <script src="../../../../../../extra.js"></script>
-                <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-                <script src="../../../../../../search/main.js"></script>
+    <script>var base_url = '../../../../../..';</script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Fira+Mono:400,700">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 
-            
-                
-                     <style>:root {--text: var(--color-white);}</style> 
-                     <style>:root {--title: var(--color-orange);}</style> 
-                     <style>:root {--primary: var(--color-orange);}</style> 
-                     <style>:root {--background: var(--color-black);}</style> 
-                
-            
-          
-    </head>
+    <link rel="stylesheet" href="../../../../../../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../../../../../assets/css/root.min.css">
+    <link rel="stylesheet" href="../../../../../../assets/css/main.min.css">
+    <link rel="stylesheet" href="../../../../../../assets/css/media.min.css">
+    <link rel="stylesheet" href="../../../../../../assets/css/mkdocstrings.min.css">
+    <script src="../../../../../../extra.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script src="../../../../../../search/main.js"></script>
 
-    <body>
-        <div class="container py-3">
-            <header>
-                    <!-- block header -->
+    
+    
+     <style>
+        :root {
+            --text: var(--color-white);
+        }
+    </style> 
+     <style>
+        :root {
+            --title: var(--color-orange);
+        }
+    </style> 
+     <style>
+        :root {
+            --primary: var(--color-orange);
+        }
+    </style> 
+     <style>
+        :root {
+            --background: var(--color-black);
+        }
+    </style> 
+    
+    
+    <link href="../../../../../../extra.css" rel="stylesheet">
+    
+</head>
+
+<body>
+    <div class="container py-3">
+        <header>
+            <!-- block header -->
 <nav class="navbar navbar-expand-xl border-bottom">
     <div class="container-fluid">
         
@@ -139,9 +158,9 @@
     </div>
 </nav>
 <!--  endblock -->
-            </header>
+        </header>
 
-            <main><!-- block search -->
+        <main><!-- block search -->
 <div class="collapse" id="collapseExample">
     <div role="search" class="search-box">
         <form id="rtd-search-form" class="wy-form" action="../../../../../../search.html" method="get">
@@ -152,8 +171,8 @@
 </div>
 <!-- endblock -->
 
-                
-                        <!-- block content -->
+            
+            <!-- block content -->
 <section class="container post" id="component-content">
     <article>
         <header>
@@ -161,6 +180,9 @@
                 <h1 class=" title" id="component-title">8.04</h1>
             
         </header>
+        
+        
+        
         <p><blockquote>
 <p>Formula Sheet: https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/47367602c26c4559e9c267f8694203bf_MIT8_04S16_FinalTest_2015.pdf</p>
 </blockquote>
@@ -240,24 +262,24 @@ $$</p>
 $$
 \begin{align<em>}
 \frac{\partial}{\partial t}\mathcal N
-&amp;=\int \frac{\Psi \partial\Psi^</em>}{\partial t}+\frac{\Psi^<em> \partial\Psi}{\partial t} \, dx \
+&amp;=\int \frac{\Psi \partial\Psi^</em>}{\partial t}+\frac{\Psi^* \partial\Psi}{\partial t} \, dx \
 &amp;= \int  -\nabla \cdot J\, dx  \
 &amp;=0.
-\end{align</em>}
+\end{align*}
 $$
 In particular, $$\frac{\partial |\Psi|^{2}}{\partial t}+\nabla \cdot J=0.$$
 Thus the <em>probability flow $J$</em> is the ROC of cumulative prob distribution below that point.</p>
 <h3 id="hermitian">Hermitian</h3>
 <p>Operator $\hat{ A}$ is <em>Hermitian</em> if
 $$
-\int \phi^<em> \hat{A} \psi \, dx =\int \psi^</em> \hat{A}\phi \, dx .
+\int \phi^* \hat{A} \psi \, dx =\int \psi^* \hat{A}\phi \, dx .
 $$
 Clearly $\hat{x}$ is Hermitian. $\hat{p}$ is a little trickier:
 $$
 \begin{align}
 \int \frac{\partial}{\partial x}\left( \phi^<em>\psi \right)  \, dx &amp;=0,\
-\int \psi^</em> i\frac{\partial}{\partial x}\phi \, dx &amp;=-\int \phi i\frac{\partial}{\partial x}\psi^<em> \, dx,\
-\int \psi^</em> \hat{p}\phi \, dx =\frac{\hbar}{i}\int \psi^<em> i\frac{\partial}{\partial x}\phi \, dx &amp;=\frac{\hbar}{i}\int \phi^</em> i\frac{\partial}{\partial x}\psi \, dx=\int \phi^*\hat{p}\psi \, dx .\</p>
+\int \psi^</em> i\frac{\partial}{\partial x}\phi \, dx &amp;=-\int \phi i\frac{\partial}{\partial x}\psi^* \, dx,\
+\int \psi^* \hat{p}\phi \, dx =\frac{\hbar}{i}\int \psi^* i\frac{\partial}{\partial x}\phi \, dx &amp;=\frac{\hbar}{i}\int \phi^* i\frac{\partial}{\partial x}\psi \, dx=\int \phi^*\hat{p}\psi \, dx .\</p>
 <p>\end{align}
 $$
 Then, given Hermitian $\hat{A},\hat{B},$ we have
@@ -315,9 +337,9 @@ Given $\left&lt; \phi,\phi \right&gt; =1,$ the <em>measured outcome</em> of $\ha
 \frac{\partial}{\partial t}\left&lt; \hat{Q} \right&gt; &amp;=\frac{\partial}{\partial t}\int \Phi^<em>\hat{Q}\Phi \, dx  \
 &amp;=\int \frac{\partial}{\partial t}\left( \Phi^</em>\hat{Q}\Phi \right)  \, dx  \
 &amp;=\int \left( \left(\frac{\partial}{\partial t}\Phi^<em>\right) \hat{Q}\Phi \right)+\left( \Phi^</em>\frac{\partial}{\partial t}\left( \hat{Q}\Phi \right)  \right)   \, dx  \
-&amp;=\int \left( \left( \frac{1}{i\hbar }\hat{H}\Phi\right)^<em> \hat{Q}\Phi  \right)  +\frac{1}{i\hbar}\left( \Phi^</em>\hat{Q}\hat{H}\Phi \right)+\left( \Phi^<em>\left( \frac{\partial}{\partial t}\hat{Q} \right) \Phi \right)  \, dx  \
-&amp;=\int -\frac{1}{i\hbar}\left(\Phi^</em>\hat{H}\hat{Q}\Phi\right)  +\frac{1}{i\hbar}\left( \Phi^<em>\hat{Q}\hat{H}\Phi \right)+\left( \Phi^</em>\left( \frac{\partial}{\partial t}\hat{Q} \right) \Phi \right)  \, dx  \
-&amp;=\left(\frac{1}{i\hbar}\int \Phi^<em>[\hat{Q},\hat{H}]\Phi \, dx \right)+\int \Phi^</em> \frac{\partial\hat{Q}}{\partial t}\Phi \, dx   \
+&amp;=\int \left( \left( \frac{1}{i\hbar }\hat{H}\Phi\right)^* \hat{Q}\Phi  \right)  +\frac{1}{i\hbar}\left( \Phi^<em>\hat{Q}\hat{H}\Phi \right)+\left( \Phi^</em>\left( \frac{\partial}{\partial t}\hat{Q} \right) \Phi \right)  \, dx  \
+&amp;=\int -\frac{1}{i\hbar}\left(\Phi^<em>\hat{H}\hat{Q}\Phi\right)  +\frac{1}{i\hbar}\left( \Phi^</em>\hat{Q}\hat{H}\Phi \right)+\left( \Phi^<em>\left( \frac{\partial}{\partial t}\hat{Q} \right) \Phi \right)  \, dx  \
+&amp;=\left(\frac{1}{i\hbar}\int \Phi^</em>[\hat{Q},\hat{H}]\Phi \, dx \right)+\int \Phi^* \frac{\partial\hat{Q}}{\partial t}\Phi \, dx   \
 &amp;=\frac{1}{i\hbar}\left&lt; [\hat{Q},\hat{H}] \right&gt; +\left&lt; \frac{\partial\hat{Q}}{\partial t} \right&gt; .
 \end{align}
 $$</p>
@@ -490,19 +512,21 @@ Plugging in $V(r)=-\frac{e^{2}k}{r}$ yields massive DE spam.</p>
 <p>Solutions for $Y$ are the spherical harmonics $Y_{lm}(\theta,\phi)=C \cdot P_{l}^{m}(\sin\theta)e^{i m\phi}$ for polynomial $P_{l}^{m}$.</p>
 <p>Solutions for $R$ are $V$-dependent, for our case it is $L_{n}^{\alpha}(r)e^{-|r|/2n}$ using the associated Laguerre polynomials $L_{n}^{\alpha}.$</p></p>
     </article>
+
+    
 </section>
 <!-- endblock -->
-                
-                
-            </main>
-
             
-                    <!-- block preview -->
+
+        </main>
+
+        
+        <!-- block preview -->
 <!-- endblock -->
-            
+        
 
-            
-                    <!-- block footer -->
+        
+        <!-- block footer -->
 <footer class="pt-4 my-md-5 pt-md-5 border-top" id="component-footer">
     <div class="row">
         <div class="col-12 col-md">
@@ -520,16 +544,16 @@ Plugging in $V(r)=-\frac{e^{2}k}{r}$ yields massive DE spam.</p>
     </div>
 </footer>
 <!-- endblock -->
-            
-        </div>
+        
+    </div>
 
-            <script src="../../../../../../assets/js/jquery-3.3.1.slim.min.js""></script>
-            <script src="../../../../../../assets/js/bootstrap.bundle.min.js""></script>
-            <script src="../../../../../../assets/js/main.min.js""></script>
-                <script src="../../../../../../extra.js" defer></script>
-                <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
-                <script src="../../../../../../search/main.js" defer></script>
+    <script src="../../../../../../assets/js/jquery-3.3.1.slim.min.js"></script>
+    <script src="../../../../../../assets/js/bootstrap.bundle.min.js"></script>
+    <script src="../../../../../../assets/js/main.min.js"></script>
+    <script src="../../../../../../extra.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+    <script src="../../../../../../search/main.js" defer></script>
 
-    </body>
+</body>
 
 </html>

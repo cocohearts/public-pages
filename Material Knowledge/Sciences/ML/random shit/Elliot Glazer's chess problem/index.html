@@ -1,49 +1,68 @@
 <!doctype html>
 <html data-bs-theme="">
-    <head>
-                <title>Elliot Glazer's chess problem - Alex Zhao's Public Pages</title>
 
-            <meta charset="utf-8">
-            <meta http-equiv="X-UA-Compatible" content="IE=edge">
-            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <title>Elliot Glazer's chess problem - Alex Zhao's Public Pages
+    </title>
 
-            
-            
-            
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-            
-                <link  rel="icon" type="image/x-icon" href="../../../../../assets/favicon.ico">
-            
+    
+    
+    
 
-        <script>var base_url = '../../../../..';</script>
-            <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Fira+Mono:400,700">
-            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+    <link rel="icon" type="image/x-icon" href="../../../../../assets/favicon.ico">
+    
+    
 
-            <link rel="stylesheet" href="../../../../../assets/css/bootstrap.min.css">
-            <link rel="stylesheet" href="../../../../../assets/css/root.min.css">
-            <link rel="stylesheet" href="../../../../../assets/css/main.min.css">
-            <link rel="stylesheet" href="../../../../../assets/css/media.min.css">
-            <link rel="stylesheet" href="../../../../../assets/css/mkdocstrings.min.css">
-                <link href="../../../../../extra.css" rel="stylesheet">
-                <script src="../../../../../extra.js"></script>
-                <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-                <script src="../../../../../search/main.js"></script>
+    <script>var base_url = '../../../../..';</script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Fira+Mono:400,700">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 
-            
-                
-                     <style>:root {--text: var(--color-white);}</style> 
-                     <style>:root {--title: var(--color-orange);}</style> 
-                     <style>:root {--primary: var(--color-orange);}</style> 
-                     <style>:root {--background: var(--color-black);}</style> 
-                
-            
-          
-    </head>
+    <link rel="stylesheet" href="../../../../../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../../../../assets/css/root.min.css">
+    <link rel="stylesheet" href="../../../../../assets/css/main.min.css">
+    <link rel="stylesheet" href="../../../../../assets/css/media.min.css">
+    <link rel="stylesheet" href="../../../../../assets/css/mkdocstrings.min.css">
+    <script src="../../../../../extra.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script src="../../../../../search/main.js"></script>
 
-    <body>
-        <div class="container py-3">
-            <header>
-                    <!-- block header -->
+    
+    
+     <style>
+        :root {
+            --text: var(--color-white);
+        }
+    </style> 
+     <style>
+        :root {
+            --title: var(--color-orange);
+        }
+    </style> 
+     <style>
+        :root {
+            --primary: var(--color-orange);
+        }
+    </style> 
+     <style>
+        :root {
+            --background: var(--color-black);
+        }
+    </style> 
+    
+    
+    <link href="../../../../../extra.css" rel="stylesheet">
+    
+</head>
+
+<body>
+    <div class="container py-3">
+        <header>
+            <!-- block header -->
 <nav class="navbar navbar-expand-xl border-bottom">
     <div class="container-fluid">
         
@@ -139,9 +158,9 @@
     </div>
 </nav>
 <!--  endblock -->
-            </header>
+        </header>
 
-            <main><!-- block search -->
+        <main><!-- block search -->
 <div class="collapse" id="collapseExample">
     <div role="search" class="search-box">
         <form id="rtd-search-form" class="wy-form" action="../../../../../search.html" method="get">
@@ -152,8 +171,8 @@
 </div>
 <!-- endblock -->
 
-                
-                        <!-- block content -->
+            
+            <!-- block content -->
 <section class="container post" id="component-content">
     <article>
         <header>
@@ -161,6 +180,9 @@
                 <h1 class=" title" id="component-title">Elliot Glazer's chess problem</h1>
             
         </header>
+        
+        
+        
         <p><h2 id="useful-properties-of-current-game-state">Useful properties of current game state</h2>
 <p>There exists an infinite sequence of proof steps such that at any point in this sequence, all available moves for the current player are reversible. </p>
 <p>Black and White can play in such a way that at any point in the sequence, any available move is reversible. In particular, Black can choose to move their knight between a8, b6, d5 only and avoid breaking 3rep draw rule (see below). Under this setup, at any point in the sequence the only pieces Black could move are the king, either knight (unable to reach any White pieces if White plays mirror) and the rook, all of which are reversible moves.</p>
@@ -227,19 +249,21 @@ so that the two values start at $0,1$ then become $001, 011$, then $001001011, 0
 <h2 id="proving-correctness">Proving correctness</h2>
 <p>It remains to show that a finite proof game exists for any finite prefix of $Q$. Equivalently we show that the bidirectional infinite sequence $P$ followed by $Q$ contains no 3rep violations. If this holds, then for any prefix $Q$ of length $N$ we take a $P$-suffix of length approximately $3N$ so that  then move a rook and move a pawn.</p></p>
     </article>
+
+    
 </section>
 <!-- endblock -->
-                
-                
-            </main>
-
             
-                    <!-- block preview -->
+
+        </main>
+
+        
+        <!-- block preview -->
 <!-- endblock -->
-            
+        
 
-            
-                    <!-- block footer -->
+        
+        <!-- block footer -->
 <footer class="pt-4 my-md-5 pt-md-5 border-top" id="component-footer">
     <div class="row">
         <div class="col-12 col-md">
@@ -257,16 +281,16 @@ so that the two values start at $0,1$ then become $001, 011$, then $001001011, 0
     </div>
 </footer>
 <!-- endblock -->
-            
-        </div>
+        
+    </div>
 
-            <script src="../../../../../assets/js/jquery-3.3.1.slim.min.js""></script>
-            <script src="../../../../../assets/js/bootstrap.bundle.min.js""></script>
-            <script src="../../../../../assets/js/main.min.js""></script>
-                <script src="../../../../../extra.js" defer></script>
-                <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
-                <script src="../../../../../search/main.js" defer></script>
+    <script src="../../../../../assets/js/jquery-3.3.1.slim.min.js"></script>
+    <script src="../../../../../assets/js/bootstrap.bundle.min.js"></script>
+    <script src="../../../../../assets/js/main.min.js"></script>
+    <script src="../../../../../extra.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+    <script src="../../../../../search/main.js" defer></script>
 
-    </body>
+</body>
 
 </html>

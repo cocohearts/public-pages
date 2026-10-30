@@ -1,49 +1,68 @@
 <!doctype html>
 <html data-bs-theme="">
-    <head>
-                <title>6.7800.4 Modeling - Alex Zhao's Public Pages</title>
 
-            <meta charset="utf-8">
-            <meta http-equiv="X-UA-Compatible" content="IE=edge">
-            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <title>6.7800.4 Modeling - Alex Zhao's Public Pages
+    </title>
 
-            
-            
-            
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-            
-                <link  rel="icon" type="image/x-icon" href="../../../../../../assets/favicon.ico">
-            
+    
+    
+    
 
-        <script>var base_url = '../../../../../..';</script>
-            <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Fira+Mono:400,700">
-            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+    <link rel="icon" type="image/x-icon" href="../../../../../../assets/favicon.ico">
+    
+    
 
-            <link rel="stylesheet" href="../../../../../../assets/css/bootstrap.min.css">
-            <link rel="stylesheet" href="../../../../../../assets/css/root.min.css">
-            <link rel="stylesheet" href="../../../../../../assets/css/main.min.css">
-            <link rel="stylesheet" href="../../../../../../assets/css/media.min.css">
-            <link rel="stylesheet" href="../../../../../../assets/css/mkdocstrings.min.css">
-                <link href="../../../../../../extra.css" rel="stylesheet">
-                <script src="../../../../../../extra.js"></script>
-                <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-                <script src="../../../../../../search/main.js"></script>
+    <script>var base_url = '../../../../../..';</script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Fira+Mono:400,700">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 
-            
-                
-                     <style>:root {--text: var(--color-white);}</style> 
-                     <style>:root {--title: var(--color-orange);}</style> 
-                     <style>:root {--primary: var(--color-orange);}</style> 
-                     <style>:root {--background: var(--color-black);}</style> 
-                
-            
-          
-    </head>
+    <link rel="stylesheet" href="../../../../../../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../../../../../assets/css/root.min.css">
+    <link rel="stylesheet" href="../../../../../../assets/css/main.min.css">
+    <link rel="stylesheet" href="../../../../../../assets/css/media.min.css">
+    <link rel="stylesheet" href="../../../../../../assets/css/mkdocstrings.min.css">
+    <script src="../../../../../../extra.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script src="../../../../../../search/main.js"></script>
 
-    <body>
-        <div class="container py-3">
-            <header>
-                    <!-- block header -->
+    
+    
+     <style>
+        :root {
+            --text: var(--color-white);
+        }
+    </style> 
+     <style>
+        :root {
+            --title: var(--color-orange);
+        }
+    </style> 
+     <style>
+        :root {
+            --primary: var(--color-orange);
+        }
+    </style> 
+     <style>
+        :root {
+            --background: var(--color-black);
+        }
+    </style> 
+    
+    
+    <link href="../../../../../../extra.css" rel="stylesheet">
+    
+</head>
+
+<body>
+    <div class="container py-3">
+        <header>
+            <!-- block header -->
 <nav class="navbar navbar-expand-xl border-bottom">
     <div class="container-fluid">
         
@@ -139,9 +158,9 @@
     </div>
 </nav>
 <!--  endblock -->
-            </header>
+        </header>
 
-            <main><!-- block search -->
+        <main><!-- block search -->
 <div class="collapse" id="collapseExample">
     <div role="search" class="search-box">
         <form id="rtd-search-form" class="wy-form" action="../../../../../../search.html" method="get">
@@ -152,8 +171,8 @@
 </div>
 <!-- endblock -->
 
-                
-                        <!-- block content -->
+            
+            <!-- block content -->
 <section class="container post" id="component-content">
     <article>
         <header>
@@ -161,6 +180,9 @@
                 <h1 class=" title" id="component-title">6.7800.4 Modeling</h1>
             
         </header>
+        
+        
+        
         <p><p>Modeling is fundamentally different from parameter estimation. We can't simply take our best parameter estimate and then apply it to a prediction, because it's a different loss we care about. For parameter estimation we use MSE or log loss; for modeling we want to use KL. This is the key idea.</p>
 <h2 id="least-informative-prior-minimax-modeling">Least Informative Prior, Minimax Modeling</h2>
 <p>Let nature choose the true parameter $x$. Hell, let them choose the prior $p_{x}$ parameterized by $w(x).$ Then we want <em>the minimax model</em> $q$ defined by</p>
@@ -191,7 +213,7 @@ $$
 &amp;= -D(p_{xy}||p_{x}p_{y})=-I(x;y).
 \end{align</em>}
 $$
-Hence the best $q$ for $y$ is that parametrized by $x$ in such a way that <em>maximizes $I(x;y)$ over all possible joint distributions</em>. This is called the <em>least informative prior</em> $p^<em>(x,y)$ and the </em>capacity<em> is $I_{p^</em>}(x,y)$. It's kind of in the "middle" of the model space, minimizing max distance to any other model.</p>
+Hence the best $q$ for $y$ is that parametrized by $x$ in such a way that <em>maximizes $I(x;y)$ over all possible joint distributions</em>. This is called the <em>least informative prior</em> $p^<em>(x,y)$ and the <em>capacity</em> is $I_{p^</em>}(x,y)$. It's kind of in the "middle" of the model space, minimizing max distance to any other model.</p>
 <blockquote>
 <p>[!important] Equidistance Property
 The optimum mixture model is equidistant from all candidate models whose parameters have nonzero prior.</p>
@@ -204,19 +226,21 @@ The optimum mixture model is equidistant from all candidate models whose paramet
 <h2 id="conjugate-priors">Conjugate Priors</h2>
 <p>Given a model, a family $Q$ is a <em>conjugate prior family</em> for that model if $p_{x}\in Q =&gt; p_{x|y}\in Q.$ Then you can do repeated Bayesian updates.</p></p>
     </article>
+
+    
 </section>
 <!-- endblock -->
-                
-                
-            </main>
-
             
-                    <!-- block preview -->
+
+        </main>
+
+        
+        <!-- block preview -->
 <!-- endblock -->
-            
+        
 
-            
-                    <!-- block footer -->
+        
+        <!-- block footer -->
 <footer class="pt-4 my-md-5 pt-md-5 border-top" id="component-footer">
     <div class="row">
         <div class="col-12 col-md">
@@ -234,16 +258,16 @@ The optimum mixture model is equidistant from all candidate models whose paramet
     </div>
 </footer>
 <!-- endblock -->
-            
-        </div>
+        
+    </div>
 
-            <script src="../../../../../../assets/js/jquery-3.3.1.slim.min.js""></script>
-            <script src="../../../../../../assets/js/bootstrap.bundle.min.js""></script>
-            <script src="../../../../../../assets/js/main.min.js""></script>
-                <script src="../../../../../../extra.js" defer></script>
-                <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
-                <script src="../../../../../../search/main.js" defer></script>
+    <script src="../../../../../../assets/js/jquery-3.3.1.slim.min.js"></script>
+    <script src="../../../../../../assets/js/bootstrap.bundle.min.js"></script>
+    <script src="../../../../../../assets/js/main.min.js"></script>
+    <script src="../../../../../../extra.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+    <script src="../../../../../../search/main.js" defer></script>
 
-    </body>
+</body>
 
 </html>
